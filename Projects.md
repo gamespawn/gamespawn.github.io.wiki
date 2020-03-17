@@ -16,4 +16,6 @@ Each **Project** has a title, thumbnail image, team, description, email, and sch
    - video-embed _(optional)_: The embed link to the YouTube video of the game. You can obtain an embed link by copying the video ID from the YouTube video's URL (the video ID is the random string of letters and numbers after the `https://www.youtube.com/watch?v=`) and then appending that video ID to the end of `https://www.youtube.com/embed/[VIDEO ID HERE]`. 
    - tags _(optional)_: A list of genres, categories, or short phrases to identify your project. Tags are currently not used for anything.
 
+## Showing a New Project on the Website
 
+Jekyll automatically searches through the `_projects` directory for new files, so you don't have to do anything special. The website will automatically generate a custom page for the project and add a listing to the Projects page.
