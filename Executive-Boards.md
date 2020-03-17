@@ -2,6 +2,8 @@
 
 Each **executive board** shows all the officers running Gamespawn for a particular school year, along with the name, email, officer position, and profile image of each officer. The executive boards are shown in the [About page](https://gamespawn.github.io/about.html).
 
+![Executive Board Image](https://github.com/gamespawn/gamespawn.github.io/blob/master/img/wiki/executive_board_1.png)
+
 ## Adding a New Executive Board
 
 1. Under `img/about`, upload the new officers' profile images. I recommend following the file naming convention of `first-last.extension`. You don't need to upload new profile images for continuing officers.
