@@ -13,6 +13,8 @@ Each **executive board** shows all the officers running Gamespawn for a particul
    - The order of the rows determines the order in which they'll appear on the webpage. The officer in the first row will appear first. The officer in the last row will appear last.
    - The image path should match the path of the image you uploaded in the `img/about` directory. Heads up: these paths are relative to the `img/` directory.
 
+![Code](https://github.com/gamespawn/gamespawn.github.io/blob/master/img/wiki/executive_board_2.png)
+
 ## Showing the Executive Board on the website
 
 Jekyll automatically searches through the `_data/officers` directory for new files, so you don't have to do anything special. The website will automatically render new executive boards found in the `_data/officers` directory.
