@@ -13,4 +13,4 @@ Each **executive board** shows all the officers running Gamespawn for a particul
 
 ## Showing the Executive Board on the website
 
-Jekyll automatically searches through the `_data/officers` directory for new files, so you don't have to do anything special.
+Jekyll automatically searches through the `_data/officers` directory for new files, so you don't have to do anything special. The website will automatically render new executive boards found in the `_data/officers` directory.
